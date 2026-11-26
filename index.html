@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan your stay at Hotel Deepjyoti in Pokhara, Nepal. Contact the hotel directly, find directions, and explore Phewa Lake and the Annapurna foothills.">
+  <meta name="theme-color" content="#122f2d">
+  <title>Hotel Deepjyoti | Pokhara, Nepal</title>
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="emblem" aria-hidden="true"><span></span></span>
+        <span>Hotel Deepjyoti<small>POKHARA, NEPAL</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#stay">Stay</a>
+        <a href="#explore">Explore</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button dark header-cta" href="#stay">Plan your stay</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title" data-depth>
+      <img class="hero-photo" src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Phewa_Lake_and_Annapurna_Range%2C_Pokhara.jpg" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <p class="eyebrow"><span class="rule"></span> POKHARA, NEPAL</p>
+        <h1 id="hero-title">Stay in the heart<br>of <em>Pokhara.</em></h1>
+        <p class="hero-description">Make Hotel Deepjyoti your base for lakeside mornings, Himalayan views, and days spent exploring Pokhara.</p>
+        <a class="button light" href="#stay">Plan your stay</a>
+      </div>
+      <button type="button" class="photo-caption" data-photo="0" hidden>Phewa Lake · View photo</button>
+    </section>
+
+    <div class="wrap stay-wrap">
+      <section class="stay" id="stay" aria-labelledby="stay-title">
+        <div class="stay-intro">
+          <p class="eyebrow">DIRECT ENQUIRIES</p>
+          <h2 id="stay-title">Plan your stay</h2>
+        </div>
+        <form id="stay-form">
+          <label>Check-in<input type="date" id="arrival" name="arrival" max="9999-12-30" required></label>
+          <label>Check-out<input type="date" id="departure" name="departure" max="9999-12-31" required></label>
+          <label>Guests<select name="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6+">6+ guests</option></select></label>
+          <button class="button dark" type="submit">Check availability</button>
+        </form>
+        <p class="stay-note">Ask the hotel directly for current rates and available rooms.</p>
+        <noscript><p>Call <a href="tel:+9779847643438">+977 984 764 3438</a> to check availability.</p></noscript>
+      </section>
+    </div>
+
+    <section class="wrap explore" id="explore" aria-labelledby="explore-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="rule"></span> EXPLORE THE VALLEY</p><h2 id="explore-title">Get to know Pokhara.</h2></div>
+        <p>Spend a morning on the water or head up into the hills for a different view of the Annapurnas.</p>
+      </div>
+      <div class="cards" id="photo-cards"></div>
+      <noscript><p>Phewa Lake, Sarangkot, and the World Peace Pagoda are three places to explore in Pokhara.</p></noscript>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="eyebrow"><span class="rule"></span> FIND US IN POKHARA</p>
+          <h2 id="contact-title">Hotel Deepjyoti</h2>
+          <p>6X4P+R57, Pokhara, Gandaki Province, Nepal</p>
+          <a class="phone" href="tel:+9779847643438">+977 984 764 3438</a>
+        </div>
+        <a class="button light" href="https://www.google.com/maps/dir/?api=1&amp;destination=6X4P%2BR57%2C%20Pokhara%2C%20Nepal" target="_blank" rel="noopener">Get directions <span class="visually-hidden">(opens in a new tab)</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Hotel Deepjyoti · Pokhara, Nepal</span>
+    <div>
+      <a href="https://www.google.com/search?q=hotel+deepjyoti+pokhara#lpg=cid:CgIgAQ%3D%3D,ik:CAoSFkNJSE0wb2dLRUlDQWdJRDQ1X1R1ZlE%3D" target="_blank" rel="noopener">Google listing <span class="visually-hidden">(opens in a new tab)</span></a>
+      <a href="https://restaurantguru.com/Hotel-DeepJyoti-Pokhara">Property details</a>
+    </div>
+  </footer>
+
+  <dialog id="enquiry" aria-labelledby="enquiry-title">
+    <form method="dialog" class="dialog-bar"><button class="close" aria-label="Close enquiry">×</button></form>
+    <p class="eyebrow">HOTEL DEEPJYOTI</p>
+    <h2 id="enquiry-title">Ask about your stay</h2>
+    <p id="stay-summary"></p>
+    <p>Call the hotel with these details to confirm room availability and rates.</p>
+    <a class="button dark" href="tel:+9779847643438">Call +977 984 764 3438</a>
+  </dialog>
+
+  <dialog id="gallery" class="gallery" aria-labelledby="photo-title">
+    <form method="dialog" class="dialog-bar"><button class="close" aria-label="Close gallery">×</button></form>
+    <div class="gallery-image" data-depth><img id="gallery-photo" alt=""></div>
+    <div class="gallery-info">
+      <div>
+        <h2 id="photo-title"></h2>
+        <p id="photo-attribution"></p>
+      </div>
+      <div class="gallery-controls">
+        <button class="button outline" id="previous" type="button">Previous</button>
+        <button class="button outline" id="next" type="button">Next</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
